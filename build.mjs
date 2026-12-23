@@ -184,13 +184,12 @@ const heroBody = `
   </div>
 </section>
 <section class="quick">
-  <h2 class="sechead"><span>Kody, które działają teraz</span></h2>
+  <h2 class="sechead"><span>Kody do sprawdzenia w grze</span></h2>
   <div class="codes">
     <button class="codepill" data-copy-text="TYSMFOR5KLIKES!"><span>TYSMFOR5KLIKES!</span><small>5 rerolli + 1 Second Wind</small></button>
-    <button class="codepill" data-copy-text="TYSMFOR1KLIKES!"><span>TYSMFOR1KLIKES!</span><small>5 Race Rerolli</small></button>
     <button class="codepill" data-copy-text="PIXEL"><span>PIXEL</span><small>450 złota + kamień + klejnoty</small></button>
   </div>
-  <p class="hint">Kliknij kod, żeby skopiować. Stan wg fan wiki z 21.12.2026, sprawdź w grze.</p>
+  <p class="hint">Kliknij kod, żeby skopiować. Stan na 23.12.2026: <code>TYSMFOR1KLIKES!</code> już nie działa i nie ma go na tej liście. Sprawdź pozostałe w grze.</p>
 </section>
 <section class="chapters">
   <h2 class="sechead"><span>Rozdziały kodeksu</span></h2>

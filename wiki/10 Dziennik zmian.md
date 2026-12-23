@@ -2,6 +2,12 @@
 
 Nowe wpisy na gorze.
 
+## 2026-12-23 - korekta kodu TYSMFOR1KLIKES!
+
+- Sprawdzone w grze: kod `TYSMFOR1KLIKES!` (5 Race Rerolli) nie dziala. Oznaczony jako nieaktywny w [[02 Kody]], [[06 Rasy i rerolle]], [[00 Start]] i [[11 Aktualizacje 3-13]].
+- Nie jest juz podawany na stronie glownej jako jeden z dzialajacych kodow.
+- `TODO`: ustalic, czy kod wygasl globalnie, czy zostal juz odebrany na koncie (kody sa jednorazowe).
+
 ## 2026-12-23 - konkrety z ekranow gry (UPD 13)
 
 - Dodano [[15 Hexer i ewolucje - konkrety z gry]]: pelne drzewko Hexera z ekranu treningu (6 umiejetnosci bazowych, 3 sciezki Super po 2 umiejetnosci, 3 Ultra z wymaganiami i umiejetnosciami, pasywki klasowe i rasowe Aetheriana, zasady Konstelacji).

@@ -13,7 +13,7 @@ Zrodlo: kanal update, posty Community Managera xyrI (24.11.2026 - 23.12.2026). T
 | 10 i 10.1 | 8-9.12 | Godspire (Crucible of Gods i Inverted Abyss), drzewko THE UMBRA, Boss Trials dla wszystkich bossow, nowy Threshold |
 | 11 | 12.12 | Ghost Duels, Deeds Book, dzienne i tygodniowe questy, kalendarz logowania, pasywki klas i ras, Bestiary |
 | 12 | 14.12 | race pity (100 Legendary, 300 Mythic), zestawy Aeonic, relikty stackuja sie do 99 |
-| 12.5 | 15.12 | prolog jako Primordial, THE HOLLOW BELL (wskrzeszenie za Robuxy), Trading Post, kod `TYSMFOR1KLIKES!` |
+| 12.5 | 15.12 | prolog jako Primordial, THE HOLLOW BELL (wskrzeszenie za Robuxy), Trading Post, kod `TYSMFOR1KLIKES!` (nie dziala od 23.12.2026, patrz [[02 Kody]]) |
 | 13 | 17.12 | nowy sklep, War Table dla gildii, gwiazdy Umbra ponad capem, mocniejsze sety Primordial/Celestial/Aeonic, wsparcia na skillach Super i Ultra |
 
 > **Uwaga do daty:** fan wiki podaje, ze UPD 13 wyszedl 18.12 o 01:55 UTC. Oficjalny post na Discordzie jest z 17.12 o 01:10, wiec trzymam sie Discorda.

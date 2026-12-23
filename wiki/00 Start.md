@@ -28,6 +28,6 @@ Stan na: 23.12.2026. Gra: Pixel Odyssey na Roblox, Place ID `85497205535559`, tw
 
 1. Przejdz prolog i dojdz do Union Square (tam odblokowuja sie kody).
 2. Dolacz do grupy Pixelborne Studios i polub gre.
-3. Wpisz kody z [[02 Kody]] (PIXEL, TYSMFOR1KLIKES!, TYSMFOR5KLIKES!).
+3. Wpisz kody z [[02 Kody]] (PIXEL, TYSMFOR5KLIKES!). Kod `TYSMFOR1KLIKES!` nie dziala (stan 23.12.2026).
 4. Wybierz klase (jest permanentna dla postaci) i roluj rase, dopiero potem wydawaj kamienie i zloto.
 5. Farm Campaign, wychodz na exit zanim skoncza sie leki. Zloto bankuje sie tylko po wyjsciu.
