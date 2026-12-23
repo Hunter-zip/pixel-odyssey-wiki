@@ -2,6 +2,14 @@
 
 Nowe wpisy na gorze.
 
+## 2026-12-23 - konkrety z ekranow gry (UPD 13)
+
+- Dodano [[15 Hexer i ewolucje - konkrety z gry]]: pelne drzewko Hexera z ekranu treningu (6 umiejetnosci bazowych, 3 sciezki Super po 2 umiejetnosci, 3 Ultra z wymaganiami i umiejetnosciami, pasywki klasowe i rasowe Aetheriana, zasady Konstelacji).
+- Rozbudowano [[06 Rasy i rerolle]] o wszystkie 15 ras z ekranu REGISTRY (rarytety, pasywki, bonusy do atrybutow).
+- Dodano [[16 Bestiariusz - akty i bossowie]]: 224 wrogow w Bestiariuszu, akty 39-47, boss The Old Duke.
+- Uzupelniono [[03 Klasy i ewolucje]] o potwierdzonego Hexera i nazwy klas widziane na tablicach graczy; [[13 Endgame]] o sekcje Bestiariusza.
+- Prywatna notatka o postaci i buildzie zostaje tylko lokalnie (nie trafia do repo ani na strone).
+
 ## 2026-12-23 - oficjalny Discord (kanal update)
 
 - Dodano notatki [[11 Aktualizacje 3-13]], [[12 Rarytety, relikty i przedmioty]], [[13 Endgame]], [[14 Gildie, zwierzaki i tryby]] na podstawie postow z kanalu update (24.11-23.12.2026).

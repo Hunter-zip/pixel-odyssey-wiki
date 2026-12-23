@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = path.dirname(fileURLToPath(import.meta.url));
+const appJs = fs.readFileSync(path.join(root, "assets/app.js"), "utf8").replace(/<\/script/gi, "<\\/script");
 const wikiDir = path.join(root, "wiki");
 const outDir = path.join(root, "public");
 fs.rmSync(outDir, { recursive: true, force: true });
@@ -159,7 +160,7 @@ ${body}
 </footer>
 </main>
 </div>
-<script src="assets/app.js"></script>
+<script>${appJs}</script>
 </body>
 </html>`;
 }
@@ -238,5 +239,4 @@ fs.writeFileSync(path.join(outDir, "search-index.json"), JSON.stringify(notes.ma
 }))));
 fs.mkdirSync(path.join(outDir, "assets"), { recursive: true });
 fs.copyFileSync(path.join(root, "assets/style.css"), path.join(outDir, "assets/style.css"));
-fs.copyFileSync(path.join(root, "assets/app.js"), path.join(outDir, "assets/app.js"));
 console.log(`Zbudowano ${notes.length} stron do ${outDir}`);

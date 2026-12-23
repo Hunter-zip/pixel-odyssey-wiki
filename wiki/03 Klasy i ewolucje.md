@@ -1,8 +1,15 @@
 # Klasy i ewolucje
 
-11 klas bazowych + ewolucje **Super** i **Ultra** + sekretne sciezki. Klasa bazowa jest wybierana po prologu i zostaje z postacia na stale.
+Wg fan wiki: 11 klas bazowych + ewolucje **Super** i **Ultra** + sekretne sciezki. Klasa bazowa jest wybierana po prologu i zostaje z postacia na stale.
 
-## Poziomy klas
+## Konkrety z gry (23.12.2026, UPD 13)
+
+- **HEXER** to potwierdzona klasa bazowa. Ekran treningu pokazuje 3 sciezki **Super**: Arcanist, Malefactor, Summoner. Kazda ma jedna **Ultra**: Chain Archon, Hex Sovereign, Archsummoner.
+- Pelne opisy umiejetnosci, ARTow, pasywek i wymagan Ultra: [[Hexer i ewolucje - konkrety z gry]].
+- Na tablicach graczy w grze widziano inne klasy: Vanguard, Rogue, Chronomancer, Primordial, AION. To tylko nazwy zaobserwowane na liscie, bez pelnych drzewek umiejetnosci.
+- W grze Hexer mial wszystkie 3 sciezki Super odblokowane, a Ultra zablokowane (wymagaja m.in. ukonczenia Act 25).
+
+## Poziomy klas (wg fan wiki)
 
 | Poziom | Jak dziala | Przyklad |
 |---|---|---|

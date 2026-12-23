@@ -18,6 +18,8 @@ Wszystkie ponizsze to fanowski serwis pixelodysseywiki.wiki (nie oficjalne zrodl
 
 Oficjalny Discord: kanal update (posty Community Managera xyrI, 24.11-23.12.2026), tekst przekazany 23.12.2026. Discord jest zrodlem pierwszej reki.
 
+Ekrany z gry (23.12.2026, UPD 13): Trening HEXER, karty Super i Ultra, PASSIVES, Konstelacja, REGISTRY - RACE, BESTIARY, THE STANDINGS, ekwipunek. Na tej podstawie powstaly [[15 Hexer i ewolucje - konkrety z gry]], [[16 Bestiariusz - akty i bossowie]] oraz sekcje "konkrety z gry" w [[03 Klasy i ewolucje]], [[06 Rasy i rerolle]] i [[13 Endgame]].
+
 Oficjalne strony gry:
 
 - https://www.roblox.com/games/85497205535559/Pixel-Odyssey

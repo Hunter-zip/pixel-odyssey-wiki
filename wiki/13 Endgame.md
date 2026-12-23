@@ -42,6 +42,11 @@
 - **Break Free** (od Act 3): szybko klikaj, zeby wyrwac sie z chwytu.
 - **Read the Swing** (od Act 6): przeczytaj strzalke i uniknij w dobra strone.
 
+## Bestiariusz
+
+- W grze Bestiariusz liczy lacznie **224 wrogow** i jest podzielony na akty; niektorzy sa ukryci jako `???`, dopoki nie zostana poznani.
+- Potwierdzone nazwy aktow 39-47 i boss **The Old Duke** (Act 43, The Last Ferry): [[Bestiariusz - akty i bossowie]]. Reszta bossow: `TODO`.
+
 ## Ghost Duels (od UPD 11, po Act 5)
 
 - Duel z "duchami" druzyn innych graczy: 1-3 Twoich bohaterow.
