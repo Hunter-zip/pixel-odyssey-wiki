@@ -1,0 +1,17 @@
+# Dziennik zmian wiki
+
+Nowe wpisy na gorze.
+
+## 2026-12-23 - oficjalny Discord (kanal update)
+
+- Dodano notatki [[11 Aktualizacje 3-13]], [[12 Rarytety, relikty i przedmioty]], [[13 Endgame]], [[14 Gildie, zwierzaki i tryby]] na podstawie postow z kanalu update (24.11-23.12.2026).
+- Skorygowano date UPD 13: oficjalny post jest z 17.12.2026 (fan wiki podawala 18.12).
+- Zapisano zapowiedz: 3 nowe klasy bazowe (w tym bard), event swiateczny, trudniejsze normalne walki. Planowany termin: 23.12.2026 ok. 18:00. `TODO` po premierze: dopisac patch notes.
+- Uzupelniono [[03 Klasy i ewolucje]] o nazwy klas z oficjalnego balansu i [[02 Kody]] o probe polubienia/ulubienia gry (darmowy prezent).
+
+## 2026-12-23 - start wiki
+
+- Powstalo wiki na podstawie artykulow pixelodysseywiki.wiki (17-21.12.2026) i opisu gry na Roblox.
+- UPD 13 (18.12.2026): nowy kod `TYSMFOR5KLIKES!` za 5000 polubien, nastepny kod przy 10 000.
+- `TODO`: potwierdzic w grze, czy kody z [[02 Kody]] dalej dzialaja.
+- `TODO`: uzupelnic pelna liste 11 klas bazowych.

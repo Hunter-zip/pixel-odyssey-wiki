@@ -1,0 +1,25 @@
+# Zrodla
+
+Wszystkie ponizsze to fanowski serwis pixelodysseywiki.wiki (nie oficjalne zrodlo dewelopera). Pobrane 23.12.2026.
+
+- https://pixelodysseywiki.wiki/ - strona glowna
+- https://pixelodysseywiki.wiki/updates/pixel-odyssey-upd-13-patch-notes/ - UPD 13, stan na 18.12.2026
+- https://pixelodysseywiki.wiki/guides/pixel-odyssey-codes/ - kody, stan na 21.12.2026
+- https://pixelodysseywiki.wiki/guides/pixel-odyssey-beginner-guide/ - poradnik startowy
+- https://pixelodysseywiki.wiki/guides/pixel-odyssey-campaign-eclipse-runs/ - tryby runow i bankowanie
+- https://pixelodysseywiki.wiki/guides/pixel-odyssey-co-op-multiplayer/ - kooperacja
+- https://pixelodysseywiki.wiki/guides/pixel-odyssey-progression-xp-guide/ - progresja i XP
+- https://pixelodysseywiki.wiki/character/pixel-odyssey-classes-guide/ - klasy
+- https://pixelodysseywiki.wiki/character/pixel-odyssey-how-to-change-class/ - zmiana klasy
+- https://pixelodysseywiki.wiki/character/pixel-odyssey-weapons-reforging/ - bronie i kucie
+- https://pixelodysseywiki.wiki/character/pixel-odyssey-races-lineage-rerolls/ - rasy i rerolle
+- https://pixelodysseywiki.wiki/economy/pixel-odyssey-storage-bag-vault/ - plecak i vault
+- https://pixelodysseywiki.wiki/economy/pixel-odyssey-vip-pass-worth-it/ - VIP
+
+Oficjalny Discord: kanal update (posty Community Managera xyrI, 24.11-23.12.2026), tekst przekazany 23.12.2026. Discord jest zrodlem pierwszej reki.
+
+Oficjalne strony gry:
+
+- https://www.roblox.com/games/85497205535559/Pixel-Odyssey
+- https://www.roblox.com/communities/573523144/Pixelborne-Studios
+- Discord podany przez wiki: https://discord.com/invite/pixelodyssey
