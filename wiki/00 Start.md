@@ -1,8 +1,8 @@
-# Pixel Odyssey [UPD 13] - prywatne wiki
+# Pixel Odyssey [Christmas Update] - prywatne wiki
 
 Stan na: 23.12.2026. Gra: Pixel Odyssey na Roblox, Place ID `85497205535559`, tworca @NoOneAnymore (Pixelborne Studios).
 
-> **Skad dane:** notatki 01-10 sa z fanowskiego serwisu pixelodysseywiki.wiki (17-21.12.2026) i strony gry na Roblox. Notatki 11-14 sa z **oficjalnego Discorda** (kanal update, posty 24.11-23.12.2026). Notatki 15-16 oraz sekcje "konkrety z gry" w 03, 06 i 13 pochodza z ekranow gry z 23.12.2026 (UPD 13). Discord jest pierwsza reka i ma pierszenstwo przy rozbieznosciach. Braki oznaczam jako `TODO`.
+> **Skad dane:** notatki 01-10 sa z fanowskiego serwisu pixelodysseywiki.wiki (17-21.12.2026) i strony gry na Roblox. Notatki 11-14 sa z **oficjalnego Discorda** (kanal update, posty 24.11-23.12.2026). Notatka 17 to oficjalny post **Christmas Update** z 23.12.2026 (wklejony przez Bartka). Notatki 15-16 oraz sekcje "konkrety z gry" w 03, 06 i 13 pochodza z ekranow gry z 23.12.2026 (UPD 13). Discord jest pierwsza reka i ma pierszenstwo przy rozbieznosciach. Braki oznaczam jako `TODO`.
 
 ## Mapa stron
 
@@ -22,12 +22,13 @@ Stan na: 23.12.2026. Gra: Pixel Odyssey na Roblox, Place ID `85497205535559`, tw
 - [[14 Gildie, zwierzaki i tryby]] - Guild Realm, pety, Boutique, questy, rangi, kody
 - [[15 Hexer i ewolucje - konkrety z gry]] - klasa bazowa Hexer, 3 Super, 3 Ultra, umiejetnosci, ARTy, pasywki
 - [[16 Bestiariusz - akty i bossowie]] - 224 wrogow, znane akty 39-47, boss The Old Duke
+- [[17 Christmas Update - Midwinter Fair i nowe klasy]] - nowe kody, Midwinter Fair, Summoner/Bard/Gamester, Eclipse Boss Rush, Boss Picks, Fates, rebalans
 - [[Zrodla]] - linki do artykulow zrodlowych
 
 ## Szybka sciaga dla nowego gracza
 
 1. Przejdz prolog i dojdz do Union Square (tam odblokowuja sie kody).
 2. Dolacz do grupy Pixelborne Studios i polub gre.
-3. Wpisz kody z [[02 Kody]] (PIXEL, TYSMFOR5KLIKES!). Kod `TYSMFOR1KLIKES!` nie dziala (stan 23.12.2026).
+3. Wpisz kody z [[02 Kody]]: `TYSMFOR10KLIKES!` i `TYSMFOR25KLIKES!` (po 5 rerolli soulbound, każdy na rasę albo trait) oraz `THANKSFOR1MVISITS!` (1 Second Wind). Wszystkie starsze kody wygasły w Christmas Update.
 4. Wybierz klase (jest permanentna dla postaci) i roluj rase, dopiero potem wydawaj kamienie i zloto.
 5. Farm Campaign, wychodz na exit zanim skoncza sie leki. Zloto bankuje sie tylko po wyjsciu.

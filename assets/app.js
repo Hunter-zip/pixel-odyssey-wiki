@@ -27,7 +27,7 @@
 
   var input=document.getElementById('search'), box=document.getElementById('results'), idx=null;
   if(input&&box){
-    fetch('search-index.json').then(function(r){return r.json();}).then(function(d){idx=d;}).catch(function(){});
+    try{idx=JSON.parse(document.getElementById('search-data').textContent||'[]');}catch(e){}
     function norm(s){return s.toLowerCase().replace(/ą/g,'a').replace(/ć/g,'c').replace(/ę/g,'e').replace(/ł/g,'l').replace(/ń/g,'n').replace(/ó/g,'o').replace(/ś/g,'s').replace(/[źż]/g,'z');}
     function render(){
       var q=norm(input.value.trim());

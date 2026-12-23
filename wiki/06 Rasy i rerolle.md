@@ -1,8 +1,8 @@
 # Rasy i rerolle (Lineage)
 
-Rasa/lineage to osobny system od klasy. Rerolle dostajesz z kodow, z VIP (1 dziennie) albo za Robuxy. Trait Reroll to osobny los, robisz go dopiero po rasie.
+Rasa/lineage to osobny system od klasy. Rerolle dostajesz z kodow, z VIP (1 dziennie), z Deeds, kalendarza, world bossow, Christmas Bundle albo za Robuxy. Trait Reroll to osobny los, robisz go dopiero po rasie; rerolle z nowych kodow (Christmas Update) mozna wydac na rase albo trait.
 
-## Wszystkie 15 ras (ekran REGISTRY - RACE, 23.12.2026)
+## 15 ras z ekranu REGISTRY (23.12.2026)
 
 Na ekranie REGISTRY widac 15 ras: po 3 w kazdym z 5 rarytetow. Klikniecie karty tylko podglada rase (nie zmienia aktywnej). Opisy ponizej to passywki i bonusy do atrybutow przepisane z kart gry.
 
@@ -29,20 +29,32 @@ Na ekranie REGISTRY widac 15 ras: po 3 w kazdym z 5 rarytetow. Klikniecie karty 
 - **Trait:** pasek postaci na ekranie REGISTRY pokazywal ceche `UNSHAKABLE` (+30 Defense, -3% obrazen). To osobny system od passywki rasy.
 - Kazda rasa ma tez krotki opis fabularny na karcie; pomijamy go w tabeli.
 
-## Zrodla rerolli
+## Nowa rasa z Christmas Update: Rimeborn (limitowana Legendary)
 
-| Zrodlo | Koszt | Co daje |
+- Dostępna w sklepie Midwinter Fair za **3000 Frostbells** (wymaga zdobytych Frostbells). Odblokowuje się na stałe na wszystkich slotach postaci.
+- Ma własny efekt padającego śniegu i rasową pasywkę: **+18% obrażeń** wrogom Marked, Staggered lub Recovering; otrzymuje **o 8% mniej obrażeń** od ciosów wroga; zaczyna walkę z **barierą 6% Max HP**.
+- `TODO`: nazwa pasywki, bonusy do atrybutów oraz to, czy Rimeborn wpada z rerolli rasy (post mówi tylko o sklepie).
+
+## Źródła rerolli
+
+| Źródło | Koszt | Co daje |
 |---|---|---|
-| Kod `TYSMFOR1KLIKES!` | 0 | **nie dziala od 23.12.2026** (mogl wygasnac lub byc juz odebrany); wczesniej 5 rerolli Lineage / Race |
+| Kod `TYSMFOR10KLIKES!` | 0 | 5 rerolli soulbound; każdy na rasę albo trait |
+| Kod `TYSMFOR25KLIKES!` | 0 | 5 rerolli soulbound; każdy na rasę albo trait |
+| Kod `THANKSFOR1MVISITS!` | 0 | 1 Second Wind (nie reroll) |
 | VIP Game Pass | 399 Robux jednorazowo | 1 darmowy reroll dziennie + 20 double XP dziennie |
 | Race Reroll (Single) | 49 Robux | 1 reroll |
 | Race Reroll Bundle | 225 Robux | pakiet |
-| Race Reroll Hoard | 1099 Robux | duzy pakiet |
-| Deeds Book | 0 | 1 Lineage reroll za kazda range V (33 deeds, 158 rang) |
+| Race Reroll Hoard | 1099 Robux | duży pakiet |
+| Christmas Bundle (jednorazowy) | Robuxy, cena `TODO` | 1800 Frostbells, 12 rerolli, Golden Santa Hat, tytuł Merrymaker |
+| Deeds Book | 0 | 1 Lineage reroll za każdą rangę V (33 deeds, 158 rang) |
 | Kalendarz logowania | 0 | Lineage rerolle m.in. w dniach 7, 14, 21 i 28 |
 | Wygrana z world bossem | 0 | 2 rerolle (bramy co 2h UTC, okno 5 min) |
 
-- Kod `TYSMFOR5KLIKES!` (5 Rerolli + 1 Second Wind wg fan wiki) wpisz w CODES i sprawdz, czy dziala. Szczegoly: [[02 Kody]].
+- **Wszystkie stare kody wygasły** w Christmas Update, w tym `TYSMFOR1KLIKES!`, `TYSMFOR5KLIKES!` i `PIXEL`. Aktywne są tylko trzy nowe kody z tabeli. Szczegóły: [[02 Kody]].
+- **Rerolle z kodów są soulbound** (przypisane do konta). Łącznie 10 rerolli z `TYSMFOR10KLIKES!` i `TYSMFOR25KLIKES!`, a każdy działa na rasę albo trait.
+- Konta z ograniczeniem losowych przedmiotów dostają w Christmas Bundle 4 Second Winds zamiast 12 rerolli.
+- Więcej o evencie, Frostbells i sklepie: [[17 Christmas Update - Midwinter Fair i nowe klasy]].
 
 ## Zasady rerollowania
 

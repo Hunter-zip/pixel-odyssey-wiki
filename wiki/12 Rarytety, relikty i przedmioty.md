@@ -46,4 +46,25 @@ Ponad Mythic sa od Update 3 nowe rarytety. Kolejnosc od najczestszego do najrzad
 - Vanity (`WEAR AS LOOK`) z UPD 5: zakladasz dowolny posiadany przedmiot jako wyglad, statystyk nie zmienia. `CLEAR LOOK` zdejmuje.
 - Mail: skrollowany, sortuje najrzadsze i Eclipsed na gore, mozna sprzedawac wybrane. Powyzej 1000 sztuk nadmiar czeka w storage i wraca z czasem. Pelna skrzynka (300) przy lepszym dropie wyrzuca najslabszy przedmiot.
 
+## Fates, Bonds i sprzęt (Christmas Update, 23.12.2026)
+
+- **Fates:** rzadkie podstaty w założonym sprzęcie budzą pasywne zdolności. Każdy Fate ma 3 rangi wzmacniane kolejnymi liniami danego rarytetu. Pełna tabela: [[17 Christmas Update - Midwinter Fair i nowe klasy]].
+
+| Fate | Rarytet | Efekt w skrócie | Linie na rangi 1 / 2 / 3 |
+|---|---|---|---|
+| First Blood | Primordial | pierwszy atak w każdego wroga +20% / 26% / 32% obrażeń | 1 / 3 / 6 |
+| Starfall | Celestial | do +7% Crit Chance i +20% Crit Damage | 1 / 3 / 5 |
+| Eternity | Aeonic | rosnące obrażenia co rundę, do +20% | 1 / 2 / 4 |
+| Cradle | Genesis | bariera na start i regeneracja HP co rundę | 1 / 2 / 3 |
+| Last Word | Omega | do +24% obrażeń i +10% Penetration | 1 / 2 / 3 |
+
+- **Bonds:** Meridian (Primordial + Celestial, +6% Perfect damage), Starclock (Celestial + Aeonic, +8% Art damage), Evergreen (Aeonic + Genesis, +4% obrażeń przy co najmniej połowie HP), Alpha and Omega (Genesis + Omega, +6% obrażeń w bossów i elitki). Bond działa na randze niższego Fate i daje +2 punkty procentowe za każdą rangę.
+- **Convergence:** po jednym podstacie z wszystkich pięciu tierów Fates daje +12% obrażeń, +8% Max HP i +3% Crit Chance.
+- **Gwarancje:** zapisany postęp dla Celestial, Aeonic, Genesis i Omega; ECL 50 daje 4x postęp, ECL 100 daje 4,5x. Porównanie sprzętu pokazuje Fates, które zyskasz lub stracisz.
+- **Skalowanie:** sprzęt skaluje się do najwyższego Eclipse ukończonego osobiście na danej postaci (broń ECL 100 na postaci z ECL 40 działa jak ECL 40, ale zachowuje oryginalny zapis ECL 100).
+- **Loadouty:** do 3 zapisanych zestawów na postać, przełączanych w hubie; sprzęt z loadouta jest chroniony przed sprzedażą i musi zostać założony lub leżeć w plecaku.
+- **Zmiany w balansie:** Mythic bronie mają min. 21 bazowego Attack; Mythic zbroje dostają +2% Max HP i +3% obrażeń basic/skill/Art; poprawiono kilka broni Primordial i Celestial; elemental roll pasuje do żywiołu; doszły malejące korzyści z nadmiernego stackowania Defense, Max HP, Perfect damage, Break i starting Barrier.
+
+Zobacz też: [[17 Christmas Update - Midwinter Fair i nowe klasy]]
+
 Zobacz tez: [[03 Klasy i ewolucje]] · [[04 Bronie i crafting]] · [[07 Ekwipunek, bag i vault]]

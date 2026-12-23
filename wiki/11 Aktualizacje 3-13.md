@@ -18,9 +18,11 @@ Zrodlo: kanal update, posty Community Managera xyrI (24.11.2026 - 23.12.2026). T
 
 > **Uwaga do daty:** fan wiki podaje, ze UPD 13 wyszedl 18.12 o 01:55 UTC. Oficjalny post na Discordzie jest z 17.12 o 01:10, wiec trzymam sie Discorda.
 
-## Po Update 13 (zapowiedzi, jeszcze nie potwierdzone w tym tekscie)
+## Po Update 13: Christmas Update (23.12.2026)
 
-- Nastepny duzy update: **3 nowe klasy bazowe** (w tym wspomniany bard), **event swiateczny**, poprawa petli rozgrywki i duzo trudniejsze normalne walki.
-- Posty z 21-23.12 mowia o obsuwach; ostatni wpis z 23.12 ok. 13:59 ("4hrs") dotyczy update'u planned na **23.12.2026 ok. 18:00** (wg Bartka). `TODO` po 18:00: sprawdzic patch notes i dopisac do wiki.
+- Zapowiedz z 21-23.12 o **3 nowych klasach** (w tym bardzie) i **evencie swiatecznym** zostala zrealizowana: **Christmas Update** wyszedl 23.12.2026. Szczegoly: [[17 Christmas Update - Midwinter Fair i nowe klasy]].
+- Wyszly 2 darmowe klasy (Summoner, Bard) i limitowany Gamester za 6000 Frostbells, Midwinter Fair, Eclipse Boss Rush, Fates i rebalans.
+- Post z Christmas Update nie wspomina wprost o "duzo trudniejszych normalnych walkach" z zapowiedzi; opisuje za to rebalans obrazen wszystkich klas (patrz [[17 Christmas Update - Midwinter Fair i nowe klasy]]). `TODO`: sprawdzic w grze, jak zmienily sie normalne walki.
+- Wszystkie stare kody wygasly, a weszly trzy nowe ([[02 Kody]]).
 
 Zobacz tez: [[12 Rarytety, relikty i przedmioty]] · [[13 Endgame]] · [[14 Gildie, zwierzaki i tryby]]

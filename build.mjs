@@ -122,10 +122,10 @@ function layout({ title, body, active, isHome = false }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)} · Pixel Odyssey Kodeks</title>
-<meta name="description" content="Prywatny, polski kodeks do gry Pixel Odyssey [UPD 13] na Roblox: kody, klasy, rarytety, endgame, gildie.">
+<meta name="description" content="Prywatny, polski kodeks do gry Pixel Odyssey [Christmas Update] na Roblox: nowe kody, Summoner, Bard, Gamester, Midwinter Fair, rarytety i endgame.">
 <meta property="og:type" content="${isHome ? "website" : "article"}">
 <meta property="og:title" content="${esc(title)} · Pixel Odyssey Kodeks">
-<meta property="og:description" content="Kody, klasy, rarytety i endgame Pixel Odyssey [UPD 13] po polsku.">
+<meta property="og:description" content="Kody, klasy, Midwinter Fair i endgame Pixel Odyssey [Christmas Update] po polsku.">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -142,7 +142,7 @@ function layout({ title, body, active, isHome = false }) {
     <input id="search" type="search" placeholder="Szukaj: kody, klasy, Godspire..." autocomplete="off" aria-label="Szukaj w kodeksie">
     <div id="results" class="results" hidden></div>
   </div>
-  <span class="upd">UPD 13 · ${UPDATED}</span>
+  <span class="upd">CHRISTMAS UPDATE · ${UPDATED}</span>
 </header>
 <div class="shell">
 <aside class="sidebar" data-sidebar>
@@ -160,21 +160,22 @@ ${body}
 </footer>
 </main>
 </div>
+<script type="application/json" id="search-data">${JSON.stringify(searchIndex).replace(/</g, "\\u003c")}</script>
 <script>${appJs}</script>
 </body>
 </html>`;
 }
 
-const indexNote = notes.find((n) => n.title.toLowerCase() === "pixel odyssey [upd 13] - prywatne wiki") || notes[0];
+const indexNote = notes.find((n) => n.title.toLowerCase() === "pixel odyssey [christmas update] - prywatne wiki") || notes[0];
 const heroBody = `
 <section class="hero">
   <div class="hero-copy">
     <p class="eyebrow">✦ PRYWATNY KODEKS PRZYGODY ✦</p>
     <h1>Pixel<br><span>Odyssey</span></h1>
-    <p class="lede">Wszystko, czego potrzebujesz po polsku: kody, klasy, rarytety, endgame i gildie. Zebrane z oficjalnego Discorda i fanowskiej wiki, bez ściemy.</p>
+    <p class="lede">Wszystko, czego potrzebujesz po polsku: kody, klasy, Midwinter Fair, rarytety, endgame i gildie. Zebrane z oficjalnego Discorda i fanowskiej wiki, bez ściemy.</p>
     <div class="herocta">
       <a class="btn gold" href="${indexNote.slug}.html">Otwórz kodeks</a>
-      <button class="btn ghost" data-copy-text="TYSMFOR5KLIKES!">Kopiuj kod: TYSMFOR5KLIKES!</button>
+      <button class="btn ghost" data-copy-text="TYSMFOR10KLIKES!">Kopiuj kod: TYSMFOR10KLIKES!</button>
     </div>
   </div>
   <div class="crest" aria-hidden="true">
@@ -184,12 +185,13 @@ const heroBody = `
   </div>
 </section>
 <section class="quick">
-  <h2 class="sechead"><span>Kody do sprawdzenia w grze</span></h2>
+  <h2 class="sechead"><span>Kody z Christmas Update</span></h2>
   <div class="codes">
-    <button class="codepill" data-copy-text="TYSMFOR5KLIKES!"><span>TYSMFOR5KLIKES!</span><small>5 rerolli + 1 Second Wind</small></button>
-    <button class="codepill" data-copy-text="PIXEL"><span>PIXEL</span><small>450 złota + kamień + klejnoty</small></button>
+    <button class="codepill" data-copy-text="TYSMFOR10KLIKES!"><span>TYSMFOR10KLIKES!</span><small>5 rerolli soulbound (rasa albo trait)</small></button>
+    <button class="codepill" data-copy-text="TYSMFOR25KLIKES!"><span>TYSMFOR25KLIKES!</span><small>5 rerolli soulbound (rasa albo trait)</small></button>
+    <button class="codepill" data-copy-text="THANKSFOR1MVISITS!"><span>THANKSFOR1MVISITS!</span><small>1 Second Wind</small></button>
   </div>
-  <p class="hint">Kliknij kod, żeby skopiować. Stan na 23.12.2026: <code>TYSMFOR1KLIKES!</code> już nie działa i nie ma go na tej liście. Sprawdź pozostałe w grze.</p>
+  <p class="hint">Kliknij kod, żeby skopiować. Stan na 23.12.2026: to nowe kody z Christmas Update. Wszystkie starsze kody, w tym <code>PIXEL</code> i <code>TYSMFOR1KLIKES!</code>, wygasły.</p>
 </section>
 <section class="chapters">
   <h2 class="sechead"><span>Rozdziały kodeksu</span></h2>
@@ -198,10 +200,10 @@ const heroBody = `
   </div>
 </section>
 <section class="statusband">
-  <div><strong>UPD 13</strong><span>żywy na serwerach od 17.12</span></div>
-  <div><strong>3 nowe klasy</strong><span>zapowiedź na 23.12, ok. 18:00</span></div>
-  <div><strong>10 aktów</strong><span>Eclipse codziennie</span></div>
-  <div><strong>1523 gwiazdy</strong><span>drzewko Umbra</span></div>
+  <div><strong>Christmas Update</strong><span>oficjalny post z 23.12</span></div>
+  <div><strong>Summoner i Bard</strong><span>2 nowe darmowe klasy</span></div>
+  <div><strong>Gamester</strong><span>limitowany za 6000 Frostbells</span></div>
+  <div><strong>Eclipse Boss Rush</strong><span>10 bossów = +1 poziom Eclipse</span></div>
 </section>`;
 
 const bodyFor = (n) => {
@@ -229,13 +231,13 @@ function firstParagraph(md) {
   return p.length > 140 ? p.slice(0, 137).trimEnd() + "…" : p;
 }
 
+const searchIndex = notes.map((n) => ({
+  t: n.title, u: n.slug + ".html", s: n.raw.replace(/[#>*`|]/g, " ").replace(/\s+/g, " ").slice(0, 4000)
+}));
 fs.writeFileSync(path.join(outDir, "index.html"), layout({ title: "Kodeks", body: heroBody, active: indexNote.slug, isHome: true }));
 for (const n of notes) {
   fs.writeFileSync(path.join(outDir, `${n.slug}.html`), layout({ title: n.title, body: bodyFor(n), active: n.slug }));
 }
-fs.writeFileSync(path.join(outDir, "search-index.json"), JSON.stringify(notes.map((n) => ({
-  t: n.title, u: n.slug + ".html", s: n.raw.replace(/[#>*`|]/g, " ").replace(/\s+/g, " ").slice(0, 4000)
-}))));
 fs.mkdirSync(path.join(outDir, "assets"), { recursive: true });
 fs.copyFileSync(path.join(root, "assets/style.css"), path.join(outDir, "assets/style.css"));
 console.log(`Zbudowano ${notes.length} stron do ${outDir}`);

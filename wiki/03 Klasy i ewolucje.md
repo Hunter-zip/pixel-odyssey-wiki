@@ -9,6 +9,21 @@ Wg fan wiki: 11 klas bazowych + ewolucje **Super** i **Ultra** + sekretne sciezk
 - Na tablicach graczy w grze widziano inne klasy: Vanguard, Rogue, Chronomancer, Primordial, AION. To tylko nazwy zaobserwowane na liscie, bez pelnych drzewek umiejetnosci.
 - W grze Hexer mial wszystkie 3 sciezki Super odblokowane, a Ultra zablokowane (wymagaja m.in. ukonczenia Act 25).
 
+## Nowe klasy z Christmas Update (23.12.2026)
+
+Oficjalny post z 23.12.2026 potwierdza dwie nowe darmowe klasy bazowe i jedną limitowaną:
+
+| Klasa | Jak zdobyć | Ewolucje (pierwsza → finał) | Rola w skrócie |
+|---|---|---|---|
+| **Summoner** | darmowa przy tworzeniu postaci | Colossus Caller → The Titan Below; Masked Weaver → The Crimson Maw | DPS na niskim HP; czaszki (Familiars) i większe Eidolony; można poświęcać Familiars na burst |
+| **Bard** | darmowa przy tworzeniu postaci | Oathsinger → God's Melody; Hellfiddler → Devil's Snare; Equinox → Judge of Reality | 6 instrumentów, timing nut, statusy i buffy dla całej drużyny (Equaliser, Encore) |
+| **Gamester** | limitowana, 6000 Frostbells na Midwinter Fair (odblokowanie na stałe na wszystkich slotach) | Hacker → Root Access; Streamer → Main Event | Kości, BUGi, jackpoty, Loot Box, Prize Wheel, Hype |
+
+- Pełne opisy umiejętności, ewolucji i nowych sigili Umbra: [[17 Christmas Update - Midwinter Fair i nowe klasy]].
+- **Uwaga do nazwy Summoner:** Hexer ma ścieżkę Super o nazwie Summoner (patrz sekcja wyżej i [[15 Hexer i ewolucje - konkrety z gry]]), a Christmas Update dodaje osobną klasę bazową Summoner. `TODO`: sprawdzić w grze, jak interfejs je rozróżnia.
+- Oficjalny post nie nazywa wprost pierwszej i drugiej ewolucji mianem Super/Ultra; zapisuję je jako pierwszą ewolucję i finał.
+- `TODO`: pełne listy umiejętności podstawowych, pasywek i drzewek nowych klas oraz ich statystyki. Post podaje tylko nazwane zdolności.
+
 ## Poziomy klas (wg fan wiki)
 
 | Poziom | Jak dziala | Przyklad |
@@ -22,9 +37,9 @@ Wg fan wiki: 11 klas bazowych + ewolucje **Super** i **Ultra** + sekretne sciezk
 
 - **Klasy odblokowywane reliktami:** Celestial (relikt The Aleph), Primordial (The First Ember), AION (The Eternal Hourglass, klasa czasu cyklicznego).
 - **Nazwy klas i specjalizacji przewijajace sie w balansie UPD 3-13:** Vanguard, Ranger, Rogue, Nightblade, Blade Tempest, Philosopher (dawniej Plague Architect), Ascendant, Empyrean, Hexer, Lifeweaver, Chronomancer, Fearmonger, Primordial, Celestial, AION. Czesc to evolucyjne Super/Ultra, nie wszystkie sa klasami bazowymi.
-- **Zapowiedziane po UPD 13:** 3 nowe klasy bazowe, w tym wspomniany przez tworce bard. `TODO`: sprawdzic, czy juz wyszly i jakie maja umiejetnosci.
+- **Zapowiedziane po UPD 13 i wydane w Christmas Update (23.12.2026):** Summoner i Bard jako darmowe klasy oraz limitowany Gamester za Frostbells. Fan wiki mowila o 11 klasach bazowych; po tym update klas bazowych jest wiecej. `TODO`: pelna aktualna lista klas bazowych i ich umiejetnosci.
 
-`TODO`: pelna lista nazw 11 klas bazowych i ich umiejetnosci - do uzupelnienia z gry lub z Discorda.
+`TODO`: pelna lista nazw klas bazowych i ich umiejetnosci - do uzupelnienia z gry lub z Discorda.
 
 ## Archetypy i do czego sa dobre
 

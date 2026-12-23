@@ -2,6 +2,16 @@
 
 Nowe wpisy na gorze.
 
+## 2026-12-23 - Christmas Update (oficjalny Discord)
+
+- Dodano [[17 Christmas Update - Midwinter Fair i nowe klasy]] na podstawie oficjalnego posta "Pixel Odyssey | Christmas Update" (Discord, wklejony przez Bartka 23.12.2026).
+- **Kody:** wszystkie stare wygasly (w tym `PIXEL`, `TYSMFOR1KLIKES!`, `TYSMFOR5KLIKES!`). Nowe: `TYSMFOR10KLIKES!` i `TYSMFOR25KLIKES!` (po 5 rerolli soulbound, kazdy na rase albo trait) oraz `THANKSFOR1MVISITS!` (1 Second Wind). Zaktualizowano [[02 Kody]], [[06 Rasy i rerolle]], [[04 Bronie i crafting]] i strone glowna.
+- **Nowe klasy:** Summoner i Bard (darmowe przy tworzeniu postaci) oraz limitowany Gamester za 6000 Frostbells (Midwinter Fair). Zaktualizowano [[03 Klasy i ewolucje]].
+- **Rasy:** nowa limitowana Legendary Rimeborn za 3000 Frostbells w sklepie swiatecznym ([[06 Rasy i rerolle]]).
+- **Event Midwinter Fair:** Frostbells, sklep, Prezenty, Christmas Eggs i pety ([[14 Gildie, zwierzaki i tryby]], [[17 Christmas Update - Midwinter Fair i nowe klasy]]).
+- **Systemy:** Eclipse Boss Rush i nowe sigile Umbra na Eclipse 75 ([[13 Endgame]]), Boss Picks, loadouty i skalowanie sprzetu, Fates/Bonds/Convergence, rebalans walki, QoL ([[12 Rarytety, relikty i przedmioty]], [[17 Christmas Update - Midwinter Fair i nowe klasy]]).
+- `TODO`: pelne listy umiejetnosci podstawowych i pasywek Summonera, Barda i Gamestera, nazwa pasywki Rimeborna, ceny pakietow Frostbells w Robuxach.
+
 ## 2026-12-23 - korekta kodu TYSMFOR1KLIKES!
 
 - Sprawdzone w grze: kod `TYSMFOR1KLIKES!` (5 Race Rerolli) nie dziala. Oznaczony jako nieaktywny w [[02 Kody]], [[06 Rasy i rerolle]], [[00 Start]] i [[11 Aktualizacje 3-13]].

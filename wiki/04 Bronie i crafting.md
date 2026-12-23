@@ -6,9 +6,11 @@ W grze jest ponad 300 broni (melee, ranged, arcane) i 700+ przedmiotow. Bronie t
 
 | Zasob | Skad | Na co wydawac | Gdzie trzymac |
 |---|---|---|---|
-| Zloto | bankowanie na exitach, kod `PIXEL` (450) | leki i sensowne ulepszenia broni | bank w Camp |
-| Reforge Stone | kod `PIXEL` (1), dropy | przekuwanie broni, ktora zostanie z Toba dlugo | vault |
-| Chipped Amethyst / Amber | kod `PIXEL`, loot z craftingu | crafting / ulepszenia miedzy runami | vault |
+| Zloto | bankowanie na exitach, sprzedaz lootu | leki i sensowne ulepszenia broni | bank w Camp |
+| Reforge Stone | dropy | przekuwanie broni, ktora zostanie z Toba dlugo | vault |
+| Chipped Amethyst / Amber | loot z craftingu | crafting / ulepszenia miedzy runami | vault |
+
+> Kod `PIXEL` wygasł w Christmas Update (23.12.2026). Zasoby, które już odebrałeś, zostają; nowe konta nie dostaną z niego złota ani kamieni. Szczegóły: [[02 Kody]].
 
 ## Kiedy wydawac Reforge Stone
 
