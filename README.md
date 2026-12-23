@@ -1,6 +1,8 @@
 # Pixel Odyssey Kodeks
 
-Prywatny, polski kodeks do gry **Pixel Odyssey [UPD 13]** na Roblox, publikowany jako strona na GitHub Pages.
+Prywatny, polski kodeks do gry **Pixel Odyssey [UPD 13]** na Roblox.
+
+Zyjaca strona: https://pixel-odyssey-kodeks-polski-do-upd-13-kody-klasy-872kf4z2cv.openbot.site
 
 ## Co tu jest
 
