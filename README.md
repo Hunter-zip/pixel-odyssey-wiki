@@ -8,7 +8,7 @@ Prywatny, polski kodeks do gry **Pixel Odyssey [UPD 13]** na Roblox, publikowany
 - `build.mjs` - prosty generator stron statycznych bez zaleznosci (Node 22).
 - `assets/` - styl i skrypt strony.
 - `public/` - wygenerowana strona (to trafia na GitHub Pages).
-- `.github/workflows/pages.yml` - automatyczny deploy po pushu na `main`.
+- GitHub Pages wymaga recznego wlaczenia w ustawieniach repo (Settings -> Pages -> Source: GitHub Actions).
 
 ## Zrodla wiedzy
 
